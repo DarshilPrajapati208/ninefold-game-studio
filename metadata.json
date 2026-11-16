@@ -1,0 +1,6 @@
+{
+  "name": "Ninefold",
+  "description": "Independent eleven person game studio in Bristol making small games about difficult places.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
