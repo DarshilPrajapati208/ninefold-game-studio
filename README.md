@@ -3,7 +3,7 @@
 A restrained, dark-led studio website for **Ninefold**, a fictional eleven-person independent game studio based in Bristol, United Kingdom. Built with React, TypeScript, Tailwind CSS v4, and Framer Motion (`motion/react`), the site pairs heavy grotesk display typography, bone-on-obsidian contrast, and a single signal-green accent with a stepped 16×16 CSS pixel character walking along a hairline beneath the hero.
 
 **Repository:** [github.com/Darshilking208/ninefold-game-studio](https://github.com/Darshilking208/ninefold-game-studio)  
-**Live Website:** `<!-- Live deployment URL placeholder — add your Cloudflare Pages URL once deployed -->`
+**Live Website:** [ninefold-game-studio.darshillprajapati97.workers.dev](https://ninefold-game-studio.darshillprajapati97.workers.dev/)
 
 ---
 
