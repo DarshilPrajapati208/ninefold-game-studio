@@ -2,7 +2,7 @@
 
 A restrained, dark-led studio website for **Ninefold**, a fictional eleven-person independent game studio based in Bristol, United Kingdom. Built with React, TypeScript, Tailwind CSS v4, and Framer Motion (`motion/react`), the site pairs heavy grotesk display typography, bone-on-obsidian contrast, and a single signal-green accent with a stepped 16×16 CSS pixel character walking along a hairline beneath the hero.
 
-**Repository:** [github.com/Darshilking208/ninefold-game-studio](https://github.com/Darshilking208/ninefold-game-studio)  
+**Repository:** [github.com/DarshilPrajapati208/ninefold-game-studio](https://github.com/DarshilPrajapati208/ninefold-game-studio)  
 **Live Website:** [ninefold-game-studio.darshillprajapati97.workers.dev](https://ninefold-game-studio.darshillprajapati97.workers.dev/)
 
 ---
@@ -265,7 +265,7 @@ ninefold-game-studio/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Darshilking208/ninefold-game-studio.git
+git clone https://github.com/DarshilPrajapati208/ninefold-game-studio.git
 cd ninefold-game-studio
 
 # 2. Install dependencies
@@ -308,7 +308,7 @@ npm run clean
 This project compiles to a pure static bundle in `dist/`, making it directly compatible with **Cloudflare Pages**:
 
 1. Log in to the **Cloudflare Dashboard** and navigate to **Workers & Pages → Create → Pages → Connect to Git**.
-2. Select the repository **`Darshilking208/ninefold-game-studio`**.
+2. Select the repository **`DarshilPrajapati208/ninefold-game-studio`**.
 3. Configure the build settings:
    - **Framework preset:** `Vite` (or `None`)
    - **Production branch:** `main`
@@ -385,4 +385,4 @@ No `LICENSE` file is currently present in this repository. Until an explicit lic
 ## Author
 
 **Darshil K Prajapati**  
-GitHub: [https://github.com/Darshilking208](https://github.com/Darshilking208)
+GitHub: [https://github.com/DarshilPrajapati208](https://github.com/DarshilPrajapati208)
